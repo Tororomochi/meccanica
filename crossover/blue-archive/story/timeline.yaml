@@ -260,6 +260,24 @@
           - `../valkyrie/police-school.yaml`
           - `../../../systems/medusa.yaml`
           - `../../../systems/zener-protocol.yaml`
+      - 見出し: 'T48: ゲヘナ帰還・先生若返り騒動・栗東寮保護者会・シャーレRABBIT事務支援編'
+        本文: |-
+          - 自由外出部三名の無断同乗を発見し、ワイルドハント中庭に戻して寮監隊へ引き渡す。6万円の捕捉報酬書類を発行後、装甲車二台でゲヘナへ帰還。
+          - 便利屋68でチーズとパンを楽しみ宿泊。翌朝40万円を無利息で立替、一時OGASと貸出インカムを終了してミレニアムへ戻る。
+          - 白雪姫の重低音動画とアリスのチェロ指導。山海経で先生が試作薬により若返り、アンナらの医療・栄養支援で成人体格と永久歯28本を回復するが、苦味への感覚変化が残る。
+          - トレセンでタキオンの入浴と理科準備室清掃を完了。「山」の訓練回想を経て、ブライト、エスポワールシチー、ダイヤモンド、ノア、416、ドリーマーの六名が栗東寮に集まり、アンナの生活態度を報告する保護者会となる。夜に帰寮。
+          - 第4日朝、ノアとRABBIT小隊、アンナがシャーレでScadente Muroを使い事務支援。アンナは無線で電子処理を完了し、宇津五郎を抱いて仮眠。先生の苦味への感覚変化が再確認される。
+          - **直近同期地点：第4日10:05頃、シャーレ執務室。** 先生は承認作業を継続し、ノアは眠るアンナを撫でている。報酬・立替返済・医療関連精算・味覚回復・次回メンテナンス日時は未確認。
+
+          関連資料:
+          - `38-gehenna-return-sensei-rejuvenation-guardian-meeting-and-rabbit-office-arc.md`
+          - `37-wildhunt-art-cargo-occult-404-and-portal-return-preparation-arc.md`
+          - `26-mdr-prank-scadente-muro-and-hyakkiyako-network-arc.md`
+          - `../gehenna/problem-solver-68.yaml`
+          - `../millennium/seminar.yaml`
+          - `../millennium/game-development-club.yaml`
+          - `../srt/rabbit-squad.yaml`
+          - `../schale/sensei.yaml`
 作品: ブルアカ
 時系列:
   - 時系列番号: 32
@@ -422,6 +440,17 @@
       - ../valkyrie/police-school.yaml
       - ../../../systems/medusa.yaml
       - ../../../systems/zener-protocol.yaml
+  - 時系列番号: 48
+    題名: ゲヘナ帰還・先生若返り騒動・栗東寮保護者会・シャーレRABBIT事務支援編
+    関連資料一覧:
+      - 38-gehenna-return-sensei-rejuvenation-guardian-meeting-and-rabbit-office-arc.md
+      - 37-wildhunt-art-cargo-occult-404-and-portal-return-preparation-arc.md
+      - 26-mdr-prank-scadente-muro-and-hyakkiyako-network-arc.md
+      - ../gehenna/problem-solver-68.yaml
+      - ../millennium/seminar.yaml
+      - ../millennium/game-development-club.yaml
+      - ../srt/rabbit-squad.yaml
+      - ../schale/sensei.yaml
 由来:
   旧ファイル: crossover/blue-archive/story/timeline.md
   保存先: Git履歴
