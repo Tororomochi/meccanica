@@ -21,8 +21,10 @@ https://github.com/Tororomochi/meccanica
 ## キャラクター検索
 
 - Blue Archive系キャラクターを探す場合は、まず `character-index.md` を参照する。
-- `character-index.md` は、キャラクター名から該当Markdownファイルへ辿るための索引として扱う。
-- キャラクター個別設定の詳細は、`character-index.md` に記載されたリンク先の各Markdownを参照する。
+- `character-index.md` は、キャラクター名から該当する日本語YAMLへ辿るための索引として扱う。
+- キャラクター個別設定の詳細は、`character-index.md` に記載されたリンク先の各YAMLを参照する。
+- 新規資料では、確認済みの原作設定、口調・描写の解釈、本作独自の設定、出典を分ける。未確認情報を確定させない。
+- 既存Markdownは過去リンク互換用に残す。設定の更新先はYAMLのみ。ストーリー・索引・全校案内のMarkdownは従来どおり。
 - 新しいキャラクター資料を追加した場合は、必要に応じて `character-index.md` にも追記する。
 
 ## Blue Archive Story運用
@@ -63,4 +65,6 @@ crossover/blue-archive/millennium/
 crossover/blue-archive/trinity/
 crossover/blue-archive/gehenna/
 crossover/blue-archive/abydos/
+crossover/blue-archive/wildhunt/overview.yaml
+crossover/blue-archive/odyssey/overview.yaml
 ```

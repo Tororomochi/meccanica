@@ -51,7 +51,9 @@ character-index.md
 運用:
 
 - Blue Archive系キャラクターを探す時は、個別ディレクトリを直接探し回る前に `character-index.md` を見る。
-- `character-index.md` でキャラクター名から該当Markdownへ移動する。
+- `character-index.md` でキャラクター名から該当する日本語YAMLへ移動する。
+- YAMLの `原作で確認` は原作資料の要約、`口調・描写の目安` は執筆用の解釈、`メカニカ世界` は本作独自の関係・認知範囲として読み分ける。
+- 旧Markdownから移行した資料は内容を維持しており、出典の再判定はしていない。設定を更新する場合は正本のYAMLを編集する。
 - 新キャラクター資料を追加した場合は、必要に応じて `character-index.md` も更新する。
 
 ---

@@ -5,7 +5,7 @@
 ## 方針
 - メカニカはミレニアムの1年生ゲーム開発部の新人として扱う
 - 本編データはここへ置かない。
-- 外部作品側キャラクター・組織・関係性をMarkdownで整理する。
+- ブルーアーカイブの人物・所属組織・関係性は日本語YAMLで整理する。物語のあらすじや他作品の資料は従来のMarkdownを使う。
 - 公式設定は要約に留め、メカニカとの関係・クロスオーバー運用を中心に記録する。
 - メカニカの原初情報、年齢、旧素性、帰還事故、2025年関連情報には触れない。
 - アロナとプラナは、先生以外には基本的に認識できない。
@@ -55,14 +55,19 @@ crossover/
 
 ## Blue Archive / Core
 
+人物設定は [キャラクター索引](character-index.md) から日本語YAMLを参照。過去のMarkdownへのリンクは引き続き開けるが、今後の設定更新はYAMLに行う。
+
+- [ワイルドハント芸術学院](crossover/blue-archive/wildhunt/overview.yaml)：オカルト研究会・特殊交易部・芸術評議会・寮監隊
+- [オデュッセイア海洋高等学校](crossover/blue-archive/odyssey/overview.yaml)：ダイビング部・アイランド・トライデントほか
+
 ```text
 crossover/
 └── blue-archive/
     ├── schools.md
     └── schale/
-        ├── arona-and-plana.md
-        ├── rin.md
-        └── sensei.md
+        ├── arona-and-plana.yaml
+        ├── rin.yaml
+        └── sensei.yaml
 ```
 
 ## Blue Archive / Story
@@ -137,13 +142,13 @@ crossover/
 crossover/
 └── blue-archive/
     └── millennium/
-        ├── c-and-c.md
-        ├── engineering-department.md
-        ├── game-development-club.md
-        ├── seminar.md
-        ├── super-phenomenon-task-force.md
-        ├── training-club.md
-        └── veritas.md
+        ├── c-and-c.yaml
+        ├── engineering-department.yaml
+        ├── game-development-club.yaml
+        ├── seminar.yaml
+        ├── super-phenomenon-task-force.yaml
+        ├── training-club.yaml
+        └── veritas.yaml
 ```
 
 ## Blue Archive / Trinity
@@ -152,15 +157,15 @@ crossover/
 crossover/
 └── blue-archive/
     └── trinity/
-        ├── after-school-sweets-club.md
-        ├── arius.md
-        ├── justice-task-force.md
-        ├── make-up-work-club.md
-        ├── overview.md
-        ├── politics-and-factions.md
-        ├── remedial-knights.md
-        ├── sisterhood.md
-        └── tea-party.md
+        ├── after-school-sweets-club.yaml
+        ├── arius.yaml
+        ├── justice-task-force.yaml
+        ├── make-up-work-club.yaml
+        ├── overview.yaml
+        ├── politics-and-factions.yaml
+        ├── remedial-knights.yaml
+        ├── sisterhood.yaml
+        └── tea-party.yaml
 ```
 
 ## Blue Archive / SRT
@@ -169,7 +174,7 @@ crossover/
 crossover/
 └── blue-archive/
     └── srt/
-        └── rabbit-squad.md
+        └── rabbit-squad.yaml
 ```
 
 ## Blue Archive / Highlander
@@ -178,7 +183,7 @@ crossover/
 crossover/
 └── blue-archive/
     └── highlander/
-        └── railroad-academy.md
+        └── railroad-academy.yaml
 ```
 
 ## Blue Archive / Valkyrie
@@ -187,7 +192,7 @@ crossover/
 crossover/
 └── blue-archive/
     └── valkyrie/
-        └── police-school.md
+        └── police-school.yaml
 ```
 
 ## Blue Archive / Seven Prisoners
@@ -196,7 +201,7 @@ crossover/
 crossover/
 └── blue-archive/
     └── seven-prisoners/
-        └── overview.md
+        └── overview.yaml
 ```
 
 ## Blue Archive / Shanhaijing
@@ -205,10 +210,10 @@ crossover/
 crossover/
 └── blue-archive/
     └── shanhaijing/
-        ├── alchemy-research-society.md
-        ├── genbu-trading-company.md
-        ├── genryumon.md
-        ├── overview.md
-        ├── peking-opera-club.md
-        └── plum-blossom-garden.md
+        ├── alchemy-research-society.yaml
+        ├── genbu-trading-company.yaml
+        ├── genryumon.yaml
+        ├── overview.yaml
+        ├── peking-opera-club.yaml
+        └── plum-blossom-garden.yaml
 ```
