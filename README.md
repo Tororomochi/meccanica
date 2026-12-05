@@ -2,6 +2,12 @@
 
 メカニカの外部作品クロスオーバー用設定資料リポジトリ。
 
+## 同期スタート
+
+「同期スタート」「あらすじアップ」「キャラ同期」では、最初に [START.yaml](START.yaml) を開く。そこから [RULES.yaml](RULES.yaml) と、必要に応じて [rule.yaml](rule.yaml) を読む。起動・運用ルールの正本は日本語YAML。
+
+ストーリーの章・時系列・章索引、キャラクター索引は従来どおりMarkdown。ルールだけをYAMLに切り替えており、旧ルールMDは過去リンク互換のため残している。
+
 ## 方針
 - メカニカはミレニアムの1年生ゲーム開発部の新人として扱う
 - 本編データはここへ置かない。
@@ -16,10 +22,10 @@
 ```text
 .
 ├── README.md
-├── START.md
-├── RULES.md
+├── START.yaml
+├── RULES.yaml
+├── rule.yaml
 ├── character-index.md
-├── rule.md
 ├── products/
 ├── systems/
 └── crossover/

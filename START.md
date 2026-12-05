@@ -1,3 +1,5 @@
+> **現行の入口／正本は [START.yaml](START.yaml)。** 下は移行前の記録です。作業時は現行YAMLを読み、下の旧手順は使いません。
+
 # START
 
 このファイルは、`Tororomochi/meccanica` リポジトリを扱う時の入口である。
