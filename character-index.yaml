@@ -1,0 +1,843 @@
+形式版: 1
+資料名: Character Index
+資料区分: キャラクター索引
+本文: "ブルーアーカイブ系クロスオーバー資料のキャラクター索引。\n\n目的は、キャラクター名から「どの日本語YAMLを見ればよいか」を素早く探せるようにすること。\n設定の正本は各リンク先のYAML。人物の原作設定と執筆上の口調を確認するときは\
+  \ `原作再照合` を先に読み、既存のアンナとの関係・独自設定は後続欄と区別する。ワイルドハントとオデュッセイアは各資料にある既存の `原作で確認` と `口調・描写の目安` を読む。既存のMarkdownは過去リンク互換用の移行時スナップショット。\n\
+  \n> 方針：まずは `crossover/blue-archive/` 配下の主要キャラクターを中心に記載する。  \n> 見落としや新規追加キャラクターは、このファイルに追記する。\n\n---"
+項目:
+  - 見出し: SCHALE / 連邦生徒会
+    項目:
+      - 見出し: '[crossover/blue-archive/schale/sensei.yaml](crossover/blue-archive/schale/sensei.yaml)'
+        箇条書き:
+          - 先生
+      - 見出し: '[crossover/blue-archive/schale/arona-and-plana.yaml](crossover/blue-archive/schale/arona-and-plana.yaml)'
+        箇条書き:
+          - アロナ
+          - プラナ
+      - 見出し: '[crossover/blue-archive/schale/rin.yaml](crossover/blue-archive/schale/rin.yaml)'
+        本文: |-
+          - 七神リン
+
+          ---
+  - 見出し: Millennium / ミレニアム
+    項目:
+      - 見出し: '[crossover/blue-archive/millennium/seminar.yaml](crossover/blue-archive/millennium/seminar.yaml)'
+        箇条書き:
+          - 早瀬ユウカ
+          - 生塩ノア
+          - 黒崎コユキ
+          - 調月リオ
+      - 見出し: '[crossover/blue-archive/millennium/game-development-club.yaml](crossover/blue-archive/millennium/game-development-club.yaml)'
+        箇条書き:
+          - 才羽モモイ
+          - 才羽ミドリ
+          - 花岡ユズ
+          - 天童アリス
+      - 見出し: '[crossover/blue-archive/millennium/veritas.yaml](crossover/blue-archive/millennium/veritas.yaml)'
+        箇条書き:
+          - 各務チヒロ
+          - 小鈎ハレ
+          - 小塗マキ
+          - 音瀬コタマ
+          - 明星ヒマリ（ヴェリタス元部長。原作では特異現象捜査部、本作資料では特異現象特捜部）
+      - 見出し: '[crossover/blue-archive/millennium/c-and-c.yaml](crossover/blue-archive/millennium/c-and-c.yaml)'
+        箇条書き:
+          - 美甘ネル
+          - 角楯カリン
+          - 一之瀬アスナ
+          - 室笠アカネ
+          - 飛鳥馬トキ
+      - 見出し: '[crossover/blue-archive/millennium/engineering-department.yaml](crossover/blue-archive/millennium/engineering-department.yaml)'
+        箇条書き:
+          - 白石ウタハ
+          - 猫塚ヒビキ
+          - 豊見コトリ
+      - 見出し: '[crossover/blue-archive/millennium/super-phenomenon-task-force.yaml](crossover/blue-archive/millennium/super-phenomenon-task-force.yaml)'
+        箇条書き:
+          - 明星ヒマリ
+          - 和泉元エイミ
+          - 天童ケイ
+      - 見出し: '[crossover/blue-archive/millennium/training-club.yaml](crossover/blue-archive/millennium/training-club.yaml)'
+        本文: |-
+          - 乙花スミレ
+
+          ---
+  - 見出し: Trinity / トリニティ
+    項目:
+      - 見出し: '[crossover/blue-archive/trinity/overview.yaml](crossover/blue-archive/trinity/overview.yaml)'
+        箇条書き:
+          - トリニティ全体の運用方針
+          - ティーパーティー、正義実現委員会、救護騎士団、シスターフッド、アリウスなどの接続軸
+      - 見出し: '[crossover/blue-archive/trinity/tea-party.yaml](crossover/blue-archive/trinity/tea-party.yaml)'
+        箇条書き:
+          - 桐藤ナギサ
+          - 聖園ミカ
+          - 百合園セイア
+      - 見出し: '[crossover/blue-archive/trinity/justice-task-force.yaml](crossover/blue-archive/trinity/justice-task-force.yaml)'
+        箇条書き:
+          - 剣先ツルギ
+          - 羽川ハスミ
+          - 静山マシロ
+          - 仲正イチカ
+      - 見出し: '[crossover/blue-archive/trinity/after-school-sweets-club.yaml](crossover/blue-archive/trinity/after-school-sweets-club.yaml)'
+        箇条書き:
+          - 栗村アイリ
+          - 伊原木ヨシミ
+          - 柚鳥ナツ
+          - 杏山カズサ
+      - 見出し: '[crossover/blue-archive/trinity/make-up-work-club.yaml](crossover/blue-archive/trinity/make-up-work-club.yaml)'
+        箇条書き:
+          - 阿慈谷ヒフミ
+          - 白洲アズサ
+          - 下江コハル
+          - 浦和ハナコ
+      - 見出し: '[crossover/blue-archive/trinity/remedial-knights.yaml](crossover/blue-archive/trinity/remedial-knights.yaml)'
+        箇条書き:
+          - 蒼森ミネ
+          - 鷲見セリナ
+          - 朝顔ハナエ
+      - 見出し: '[crossover/blue-archive/trinity/sisterhood.yaml](crossover/blue-archive/trinity/sisterhood.yaml)'
+        箇条書き:
+          - 歌住サクラコ
+          - 若葉ヒナタ
+          - 伊落マリー
+      - 見出し: '[crossover/blue-archive/trinity/arius.yaml](crossover/blue-archive/trinity/arius.yaml)'
+        箇条書き:
+          - 錠前サオリ
+          - 戒野ミサキ
+          - 槌永ヒヨリ
+          - 秤アツコ
+          - 白洲アズサ
+      - 見出し: '[crossover/blue-archive/trinity/politics-and-factions.yaml](crossover/blue-archive/trinity/politics-and-factions.yaml)'
+        本文: |-
+          - トリニティの政治・派閥・陰湿さの運用資料
+          - キャラ個別より、派閥構造・空気感の参照用
+
+          ---
+  - 見出し: SRT
+    項目:
+      - 見出し: '[crossover/blue-archive/srt/rabbit-squad.yaml](crossover/blue-archive/srt/rabbit-squad.yaml)'
+        本文: |-
+          - 月雪ミヤコ
+          - 空井サキ
+          - 霞沢ミユ
+          - 風倉モエ
+
+          ---
+  - 見出し: Highlander / ハイランダー
+    項目:
+      - 見出し: '[crossover/blue-archive/highlander/railroad-academy.yaml](crossover/blue-archive/highlander/railroad-academy.yaml)'
+        本文: |-
+          - 橘ヒカリ
+          - 橘ノゾミ
+
+          ---
+  - 見出し: Valkyrie / ヴァルキューレ
+    項目:
+      - 見出し: '[crossover/blue-archive/valkyrie/police-school.yaml](crossover/blue-archive/valkyrie/police-school.yaml)'
+        本文: |-
+          - 尾刃カンナ
+          - 中務キリノ
+          - 合歓垣フブキ
+
+          ---
+  - 見出し: ワイルドハント芸術学院
+    項目:
+      - 見出し: '[ワイルドハント芸術学院の人物設定（YAML）](crossover/blue-archive/wildhunt/overview.yaml)'
+        本文: |-
+          - オカルト研究会：白尾エリ、板垣カノエ、椎名ツムギ、衣斐レナ
+          - 特殊交易部：桜井ミヨ、若狭フユ、薄葉リツ
+          - 芸術評議会：雲類鷲マナミ、雲林院ウララ、久遠寺カノン
+          - 寮監隊：小城サヨ、ヒロミ、ミリア
+
+          ---
+  - 見出し: オデュッセイア海洋高等学校
+    項目:
+      - 見出し: '[オデュッセイア海洋高等学校の人物設定（YAML）](crossover/blue-archive/odyssey/overview.yaml)'
+        本文: |-
+          - ダイビング部：渡海ココロ、淵上コトネ、サユリ、マキナ
+          - トライデント：小森スミカ、トオル
+          - アイランド：海路ミナト、灯下アミ
+          - クルーズ運営部：千石ミツキ
+          - 医務室：船守サナエ
+          - 海賊船団（関連人物）：護守ナナミ
+
+          ---
+  - 見出し: Seven Prisoners / 七囚人
+    項目:
+      - 見出し: '[crossover/blue-archive/seven-prisoners/overview.yaml](crossover/blue-archive/seven-prisoners/overview.yaml)'
+        本文: |-
+          - 狐坂ワカモ
+          - 清澄アキラ
+          - カイ
+          - アケミ
+
+          ---
+  - 見出し: Shanhaijing / 山海経
+    項目:
+      - 見出し: '[crossover/blue-archive/shanhaijing/overview.yaml](crossover/blue-archive/shanhaijing/overview.yaml)'
+        箇条書き:
+          - 山海経全体の運用方針
+          - 玄龍門、錬丹術研究会、梅花園、玄武商会、京劇部の接続軸
+      - 見出し: '[crossover/blue-archive/shanhaijing/genryumon.yaml](crossover/blue-archive/shanhaijing/genryumon.yaml)'
+        箇条書き:
+          - 竜華キサキ
+          - 近衛ミナ
+      - 見出し: '[crossover/blue-archive/shanhaijing/alchemy-research-society.yaml](crossover/blue-archive/shanhaijing/alchemy-research-society.yaml)'
+        箇条書き:
+          - 薬子サヤ
+      - 見出し: '[crossover/blue-archive/shanhaijing/plum-blossom-garden.yaml](crossover/blue-archive/shanhaijing/plum-blossom-garden.yaml)'
+        箇条書き:
+          - 春原シュン
+          - 春原ココナ
+      - 見出し: '[crossover/blue-archive/shanhaijing/genbu-trading-company.yaml](crossover/blue-archive/shanhaijing/genbu-trading-company.yaml)'
+        箇条書き:
+          - 朱城ルミ
+      - 見出し: '[crossover/blue-archive/shanhaijing/peking-opera-club.yaml](crossover/blue-archive/shanhaijing/peking-opera-club.yaml)'
+        本文: |-
+          - 要追記
+
+          ---
+  - 見出し: Red Winter / レッドウィンター
+    項目:
+      - 見出し: '[crossover/blue-archive/red-winter/overview.yaml](crossover/blue-archive/red-winter/overview.yaml)'
+        箇条書き:
+          - レッドウィンター全体の運用方針
+          - 事務局、親衛隊、工務部、特別クラス、知識解放戦線の接続軸
+      - 見出し: '[crossover/blue-archive/red-winter/secretariat.yaml](crossover/blue-archive/red-winter/secretariat.yaml)'
+        箇条書き:
+          - 連河チェリノ
+          - 佐城トモエ
+      - 見出し: '[crossover/blue-archive/red-winter/guard.yaml](crossover/blue-archive/red-winter/guard.yaml)'
+        箇条書き:
+          - 池倉マリナ
+      - 見出し: '[crossover/blue-archive/red-winter/labor-party.yaml](crossover/blue-archive/red-winter/labor-party.yaml)'
+        箇条書き:
+          - 安守ミノリ
+      - 見出し: '[crossover/blue-archive/red-winter/special-class.yaml](crossover/blue-archive/red-winter/special-class.yaml)'
+        箇条書き:
+          - 天見ノドカ
+          - 間宵シグレ
+      - 見出し: '[crossover/blue-archive/red-winter/knowledge-liberation-front.yaml](crossover/blue-archive/red-winter/knowledge-liberation-front.yaml)'
+        本文: |-
+          - 姫木メル
+          - 秋泉モミジ
+
+          ---
+  - 見出し: Hyakkiyako / 百鬼夜行
+    項目:
+      - 見出し: '[crossover/blue-archive/hyakkiyako/overview.yaml](crossover/blue-archive/hyakkiyako/overview.yaml)'
+        箇条書き:
+          - 百鬼夜行全体の運用方針
+          - 陰陽部、百花繚乱、忍術研究部、花鳥風月部などの接続軸
+      - 見出し: '[crossover/blue-archive/hyakkiyako/yin-yang-club.yaml](crossover/blue-archive/hyakkiyako/yin-yang-club.yaml)'
+        箇条書き:
+          - 天地ニヤ
+          - 桑上カホ
+          - 和楽チセ
+      - 見出し: '[crossover/blue-archive/hyakkiyako/hyakkaryouran.yaml](crossover/blue-archive/hyakkiyako/hyakkaryouran.yaml)'
+        箇条書き:
+          - 御稜ナグサ
+          - 不破レンゲ
+          - 桐生キキョウ
+          - 勘解由小路ユカリ
+      - 見出し: '[crossover/blue-archive/hyakkiyako/ninjutsu-research-club.yaml](crossover/blue-archive/hyakkiyako/ninjutsu-research-club.yaml)'
+        箇条書き:
+          - 千鳥ミチル
+          - 久田イズナ
+          - 大野ツクヨ
+      - 見出し: '[crossover/blue-archive/hyakkiyako/nature-beauty.yaml](crossover/blue-archive/hyakkiyako/nature-beauty.yaml)'
+        本文: |-
+          - コクリコ
+          - 箭吹シュロ
+          - 土生アザミ
+
+          ---
+  - 見出し: Gehenna / ゲヘナ
+    項目:
+      - 見出し: '[crossover/blue-archive/gehenna/overview.yaml](crossover/blue-archive/gehenna/overview.yaml)'
+        箇条書き:
+          - ゲヘナ全体の運用方針
+      - 見出し: '[crossover/blue-archive/gehenna/prefect-team.yaml](crossover/blue-archive/gehenna/prefect-team.yaml)'
+        箇条書き:
+          - 空崎ヒナ
+          - 天雨アコ
+          - 銀鏡イオリ
+          - 火宮チナツ
+      - 見出し: '[crossover/blue-archive/gehenna/pandemonium-society.yaml](crossover/blue-archive/gehenna/pandemonium-society.yaml)'
+        箇条書き:
+          - 羽沼マコト
+          - 棗イロハ
+          - 丹花イブキ
+          - 京極サツキ
+          - 元宮チアキ
+      - 見出し: '[crossover/blue-archive/gehenna/problem-solver-68.yaml](crossover/blue-archive/gehenna/problem-solver-68.yaml)'
+        箇条書き:
+          - 陸八魔アル
+          - 浅黄ムツキ
+          - 鬼方カヨコ
+          - 伊草ハルカ
+      - 見出し: '[crossover/blue-archive/gehenna/hot-spring-development.yaml](crossover/blue-archive/gehenna/hot-spring-development.yaml)'
+        箇条書き:
+          - 鬼怒川カスミ
+          - 下倉メグ
+      - 見出し: '[crossover/blue-archive/gehenna/emergency-medicine-club.yaml](crossover/blue-archive/gehenna/emergency-medicine-club.yaml)'
+        箇条書き:
+          - 氷室セナ
+      - 見出し: '[crossover/blue-archive/gehenna/sparkle-club.yaml](crossover/blue-archive/gehenna/sparkle-club.yaml)'
+        箇条書き:
+          - 夜桜キララ
+          - 旗見エリカ
+      - 見出し: '[crossover/blue-archive/gehenna/school-lunch-club.yaml](crossover/blue-archive/gehenna/school-lunch-club.yaml)'
+        箇条書き:
+          - 愛清フウカ
+          - 牛牧ジュリ
+      - 見出し: '[crossover/blue-archive/gehenna/gourmet-research-society.yaml](crossover/blue-archive/gehenna/gourmet-research-society.yaml)'
+        本文: |-
+          - 黒舘ハルナ
+          - 赤司ジュンコ
+          - 鰐渕アカリ
+          - 獅子堂イズミ
+
+          ---
+  - 見出し: Abydos / アビドス
+    項目:
+      - 見出し: '[crossover/blue-archive/abydos/overview.yaml](crossover/blue-archive/abydos/overview.yaml)'
+        箇条書き:
+          - アビドス全体の運用方針
+      - 見出し: '[crossover/blue-archive/abydos/foreclosure-task-force.yaml](crossover/blue-archive/abydos/foreclosure-task-force.yaml)'
+        本文: |-
+          - 小鳥遊ホシノ
+          - 砂狼シロコ
+          - 十六夜ノノミ
+          - 黒見セリカ
+          - 奥空アヤネ
+          - 梔子ユメ（関連人物。個別運用対象ではなく背景注記）
+
+          ---
+  - 見出し: メンテナンス用メモ
+    本文: |-
+      新しいキャラクター資料を追加したら、以下の形式で追記する。
+
+      ```md
+      ### [path/to/file.yaml](path/to/file.yaml)
+
+      - キャラクター名
+      - キャラクター名
+      ```
+
+      同じYAMLに複数組織を収録している場合は、組織単位で人物名を並べてよい。
+      キャラクター個別設定ではなく、学校・組織・世界観だけのファイルは「運用方針」「接続軸」として記載する。
+登録資料:
+- 学校・組織: SCHALE / 連邦生徒会
+  資料: crossover/blue-archive/schale/sensei.yaml
+  掲載名・注記:
+  - 先生
+  人物名:
+  - 先生
+- 学校・組織: SCHALE / 連邦生徒会
+  資料: crossover/blue-archive/schale/arona-and-plana.yaml
+  掲載名・注記:
+  - アロナ
+  - プラナ
+  人物名:
+  - アロナ
+  - プラナ
+- 学校・組織: SCHALE / 連邦生徒会
+  資料: crossover/blue-archive/schale/rin.yaml
+  掲載名・注記:
+  - 七神リン
+  人物名:
+  - 七神リン
+- 学校・組織: Millennium / ミレニアム
+  資料: crossover/blue-archive/millennium/seminar.yaml
+  掲載名・注記:
+  - 早瀬ユウカ
+  - 生塩ノア
+  - 黒崎コユキ
+  - 調月リオ
+  人物名:
+  - 早瀬ユウカ
+  - 生塩ノア
+  - 黒崎コユキ
+  - 調月リオ
+- 学校・組織: Millennium / ミレニアム
+  資料: crossover/blue-archive/millennium/game-development-club.yaml
+  掲載名・注記:
+  - 才羽モモイ
+  - 才羽ミドリ
+  - 花岡ユズ
+  - 天童アリス
+  人物名:
+  - 才羽モモイ
+  - 才羽ミドリ
+  - 花岡ユズ
+  - 天童アリス
+- 学校・組織: Millennium / ミレニアム
+  資料: crossover/blue-archive/millennium/veritas.yaml
+  掲載名・注記:
+  - 各務チヒロ
+  - 小鈎ハレ
+  - 小塗マキ
+  - 音瀬コタマ
+  - 明星ヒマリ（ヴェリタス元部長。原作では特異現象捜査部、本作資料では特異現象特捜部）
+  人物名:
+  - 各務チヒロ
+  - 小鈎ハレ
+  - 小塗マキ
+  - 音瀬コタマ
+  - 明星ヒマリ
+- 学校・組織: Millennium / ミレニアム
+  資料: crossover/blue-archive/millennium/c-and-c.yaml
+  掲載名・注記:
+  - 美甘ネル
+  - 角楯カリン
+  - 一之瀬アスナ
+  - 室笠アカネ
+  - 飛鳥馬トキ
+  人物名:
+  - 美甘ネル
+  - 角楯カリン
+  - 一之瀬アスナ
+  - 室笠アカネ
+  - 飛鳥馬トキ
+- 学校・組織: Millennium / ミレニアム
+  資料: crossover/blue-archive/millennium/engineering-department.yaml
+  掲載名・注記:
+  - 白石ウタハ
+  - 猫塚ヒビキ
+  - 豊見コトリ
+  人物名:
+  - 白石ウタハ
+  - 猫塚ヒビキ
+  - 豊見コトリ
+- 学校・組織: Millennium / ミレニアム
+  資料: crossover/blue-archive/millennium/super-phenomenon-task-force.yaml
+  掲載名・注記:
+  - 明星ヒマリ
+  - 和泉元エイミ
+  - 天童ケイ
+  人物名:
+  - 明星ヒマリ
+  - 和泉元エイミ
+  - 天童ケイ
+- 学校・組織: Millennium / ミレニアム
+  資料: crossover/blue-archive/millennium/training-club.yaml
+  掲載名・注記:
+  - 乙花スミレ
+  人物名:
+  - 乙花スミレ
+- 学校・組織: Trinity / トリニティ
+  資料: crossover/blue-archive/trinity/overview.yaml
+  掲載名・注記:
+  - トリニティ全体の運用方針
+  - ティーパーティー、正義実現委員会、救護騎士団、シスターフッド、アリウスなどの接続軸
+  人物名: []
+- 学校・組織: Trinity / トリニティ
+  資料: crossover/blue-archive/trinity/tea-party.yaml
+  掲載名・注記:
+  - 桐藤ナギサ
+  - 聖園ミカ
+  - 百合園セイア
+  人物名:
+  - 桐藤ナギサ
+  - 聖園ミカ
+  - 百合園セイア
+- 学校・組織: Trinity / トリニティ
+  資料: crossover/blue-archive/trinity/justice-task-force.yaml
+  掲載名・注記:
+  - 剣先ツルギ
+  - 羽川ハスミ
+  - 静山マシロ
+  - 仲正イチカ
+  人物名:
+  - 剣先ツルギ
+  - 羽川ハスミ
+  - 静山マシロ
+  - 仲正イチカ
+- 学校・組織: Trinity / トリニティ
+  資料: crossover/blue-archive/trinity/after-school-sweets-club.yaml
+  掲載名・注記:
+  - 栗村アイリ
+  - 伊原木ヨシミ
+  - 柚鳥ナツ
+  - 杏山カズサ
+  人物名:
+  - 栗村アイリ
+  - 伊原木ヨシミ
+  - 柚鳥ナツ
+  - 杏山カズサ
+- 学校・組織: Trinity / トリニティ
+  資料: crossover/blue-archive/trinity/make-up-work-club.yaml
+  掲載名・注記:
+  - 阿慈谷ヒフミ
+  - 白洲アズサ
+  - 下江コハル
+  - 浦和ハナコ
+  人物名:
+  - 阿慈谷ヒフミ
+  - 白洲アズサ
+  - 下江コハル
+  - 浦和ハナコ
+- 学校・組織: Trinity / トリニティ
+  資料: crossover/blue-archive/trinity/remedial-knights.yaml
+  掲載名・注記:
+  - 蒼森ミネ
+  - 鷲見セリナ
+  - 朝顔ハナエ
+  人物名:
+  - 蒼森ミネ
+  - 鷲見セリナ
+  - 朝顔ハナエ
+- 学校・組織: Trinity / トリニティ
+  資料: crossover/blue-archive/trinity/sisterhood.yaml
+  掲載名・注記:
+  - 歌住サクラコ
+  - 若葉ヒナタ
+  - 伊落マリー
+  人物名:
+  - 歌住サクラコ
+  - 若葉ヒナタ
+  - 伊落マリー
+- 学校・組織: Trinity / トリニティ
+  資料: crossover/blue-archive/trinity/arius.yaml
+  掲載名・注記:
+  - 錠前サオリ
+  - 戒野ミサキ
+  - 槌永ヒヨリ
+  - 秤アツコ
+  - 白洲アズサ
+  人物名:
+  - 錠前サオリ
+  - 戒野ミサキ
+  - 槌永ヒヨリ
+  - 秤アツコ
+  - 白洲アズサ
+- 学校・組織: Trinity / トリニティ
+  資料: crossover/blue-archive/trinity/politics-and-factions.yaml
+  掲載名・注記:
+  - トリニティの政治・派閥・陰湿さの運用資料
+  - キャラ個別より、派閥構造・空気感の参照用
+  人物名: []
+- 学校・組織: SRT
+  資料: crossover/blue-archive/srt/rabbit-squad.yaml
+  掲載名・注記:
+  - 月雪ミヤコ
+  - 空井サキ
+  - 霞沢ミユ
+  - 風倉モエ
+  人物名:
+  - 月雪ミヤコ
+  - 空井サキ
+  - 霞沢ミユ
+  - 風倉モエ
+- 学校・組織: Highlander / ハイランダー
+  資料: crossover/blue-archive/highlander/railroad-academy.yaml
+  掲載名・注記:
+  - 橘ヒカリ
+  - 橘ノゾミ
+  人物名:
+  - 橘ヒカリ
+  - 橘ノゾミ
+- 学校・組織: Valkyrie / ヴァルキューレ
+  資料: crossover/blue-archive/valkyrie/police-school.yaml
+  掲載名・注記:
+  - 尾刃カンナ
+  - 中務キリノ
+  - 合歓垣フブキ
+  人物名:
+  - 尾刃カンナ
+  - 中務キリノ
+  - 合歓垣フブキ
+- 学校・組織: ワイルドハント芸術学院
+  資料: crossover/blue-archive/wildhunt/overview.yaml
+  掲載名・注記:
+  - オカルト研究会：白尾エリ、板垣カノエ、椎名ツムギ、衣斐レナ
+  - 特殊交易部：桜井ミヨ、若狭フユ、薄葉リツ
+  - 芸術評議会：雲類鷲マナミ、雲林院ウララ、久遠寺カノン
+  - 寮監隊：小城サヨ、ヒロミ、ミリア
+  人物名:
+  - 白尾エリ
+  - 板垣カノエ
+  - 椎名ツムギ
+  - 衣斐レナ
+  - 桜井ミヨ
+  - 若狭フユ
+  - 薄葉リツ
+  - 雲類鷲マナミ
+  - 雲林院ウララ
+  - 久遠寺カノン
+  - 小城サヨ
+  - ヒロミ
+  - ミリア
+- 学校・組織: オデュッセイア海洋高等学校
+  資料: crossover/blue-archive/odyssey/overview.yaml
+  掲載名・注記:
+  - ダイビング部：渡海ココロ、淵上コトネ、サユリ、マキナ
+  - トライデント：小森スミカ、トオル
+  - アイランド：海路ミナト、灯下アミ
+  - クルーズ運営部：千石ミツキ
+  - 医務室：船守サナエ
+  - 海賊船団（関連人物）：護守ナナミ
+  人物名:
+  - 渡海ココロ
+  - 淵上コトネ
+  - サユリ
+  - マキナ
+  - 小森スミカ
+  - トオル
+  - 海路ミナト
+  - 灯下アミ
+  - 千石ミツキ
+  - 船守サナエ
+  - 護守ナナミ
+- 学校・組織: Seven Prisoners / 七囚人
+  資料: crossover/blue-archive/seven-prisoners/overview.yaml
+  掲載名・注記:
+  - 狐坂ワカモ
+  - 清澄アキラ
+  - カイ
+  - アケミ
+  人物名:
+  - 狐坂ワカモ
+  - 清澄アキラ
+  - カイ
+  - アケミ
+- 学校・組織: Shanhaijing / 山海経
+  資料: crossover/blue-archive/shanhaijing/overview.yaml
+  掲載名・注記:
+  - 山海経全体の運用方針
+  - 玄龍門、錬丹術研究会、梅花園、玄武商会、京劇部の接続軸
+  人物名: []
+- 学校・組織: Shanhaijing / 山海経
+  資料: crossover/blue-archive/shanhaijing/genryumon.yaml
+  掲載名・注記:
+  - 竜華キサキ
+  - 近衛ミナ
+  人物名:
+  - 竜華キサキ
+  - 近衛ミナ
+- 学校・組織: Shanhaijing / 山海経
+  資料: crossover/blue-archive/shanhaijing/alchemy-research-society.yaml
+  掲載名・注記:
+  - 薬子サヤ
+  人物名:
+  - 薬子サヤ
+- 学校・組織: Shanhaijing / 山海経
+  資料: crossover/blue-archive/shanhaijing/plum-blossom-garden.yaml
+  掲載名・注記:
+  - 春原シュン
+  - 春原ココナ
+  人物名:
+  - 春原シュン
+  - 春原ココナ
+- 学校・組織: Shanhaijing / 山海経
+  資料: crossover/blue-archive/shanhaijing/genbu-trading-company.yaml
+  掲載名・注記:
+  - 朱城ルミ
+  人物名:
+  - 朱城ルミ
+- 学校・組織: Shanhaijing / 山海経
+  資料: crossover/blue-archive/shanhaijing/peking-opera-club.yaml
+  掲載名・注記:
+  - 要追記
+  人物名: []
+- 学校・組織: Red Winter / レッドウィンター
+  資料: crossover/blue-archive/red-winter/overview.yaml
+  掲載名・注記:
+  - レッドウィンター全体の運用方針
+  - 事務局、親衛隊、工務部、特別クラス、知識解放戦線の接続軸
+  人物名: []
+- 学校・組織: Red Winter / レッドウィンター
+  資料: crossover/blue-archive/red-winter/secretariat.yaml
+  掲載名・注記:
+  - 連河チェリノ
+  - 佐城トモエ
+  人物名:
+  - 連河チェリノ
+  - 佐城トモエ
+- 学校・組織: Red Winter / レッドウィンター
+  資料: crossover/blue-archive/red-winter/guard.yaml
+  掲載名・注記:
+  - 池倉マリナ
+  人物名:
+  - 池倉マリナ
+- 学校・組織: Red Winter / レッドウィンター
+  資料: crossover/blue-archive/red-winter/labor-party.yaml
+  掲載名・注記:
+  - 安守ミノリ
+  人物名:
+  - 安守ミノリ
+- 学校・組織: Red Winter / レッドウィンター
+  資料: crossover/blue-archive/red-winter/special-class.yaml
+  掲載名・注記:
+  - 天見ノドカ
+  - 間宵シグレ
+  人物名:
+  - 天見ノドカ
+  - 間宵シグレ
+- 学校・組織: Red Winter / レッドウィンター
+  資料: crossover/blue-archive/red-winter/knowledge-liberation-front.yaml
+  掲載名・注記:
+  - 姫木メル
+  - 秋泉モミジ
+  人物名:
+  - 姫木メル
+  - 秋泉モミジ
+- 学校・組織: Hyakkiyako / 百鬼夜行
+  資料: crossover/blue-archive/hyakkiyako/overview.yaml
+  掲載名・注記:
+  - 百鬼夜行全体の運用方針
+  - 陰陽部、百花繚乱、忍術研究部、花鳥風月部などの接続軸
+  人物名: []
+- 学校・組織: Hyakkiyako / 百鬼夜行
+  資料: crossover/blue-archive/hyakkiyako/yin-yang-club.yaml
+  掲載名・注記:
+  - 天地ニヤ
+  - 桑上カホ
+  - 和楽チセ
+  人物名:
+  - 天地ニヤ
+  - 桑上カホ
+  - 和楽チセ
+- 学校・組織: Hyakkiyako / 百鬼夜行
+  資料: crossover/blue-archive/hyakkiyako/hyakkaryouran.yaml
+  掲載名・注記:
+  - 御稜ナグサ
+  - 不破レンゲ
+  - 桐生キキョウ
+  - 勘解由小路ユカリ
+  人物名:
+  - 御稜ナグサ
+  - 不破レンゲ
+  - 桐生キキョウ
+  - 勘解由小路ユカリ
+- 学校・組織: Hyakkiyako / 百鬼夜行
+  資料: crossover/blue-archive/hyakkiyako/ninjutsu-research-club.yaml
+  掲載名・注記:
+  - 千鳥ミチル
+  - 久田イズナ
+  - 大野ツクヨ
+  人物名:
+  - 千鳥ミチル
+  - 久田イズナ
+  - 大野ツクヨ
+- 学校・組織: Hyakkiyako / 百鬼夜行
+  資料: crossover/blue-archive/hyakkiyako/nature-beauty.yaml
+  掲載名・注記:
+  - コクリコ
+  - 箭吹シュロ
+  - 土生アザミ
+  人物名:
+  - コクリコ
+  - 箭吹シュロ
+  - 土生アザミ
+- 学校・組織: Gehenna / ゲヘナ
+  資料: crossover/blue-archive/gehenna/overview.yaml
+  掲載名・注記:
+  - ゲヘナ全体の運用方針
+  人物名: []
+- 学校・組織: Gehenna / ゲヘナ
+  資料: crossover/blue-archive/gehenna/prefect-team.yaml
+  掲載名・注記:
+  - 空崎ヒナ
+  - 天雨アコ
+  - 銀鏡イオリ
+  - 火宮チナツ
+  人物名:
+  - 空崎ヒナ
+  - 天雨アコ
+  - 銀鏡イオリ
+  - 火宮チナツ
+- 学校・組織: Gehenna / ゲヘナ
+  資料: crossover/blue-archive/gehenna/pandemonium-society.yaml
+  掲載名・注記:
+  - 羽沼マコト
+  - 棗イロハ
+  - 丹花イブキ
+  - 京極サツキ
+  - 元宮チアキ
+  人物名:
+  - 羽沼マコト
+  - 棗イロハ
+  - 丹花イブキ
+  - 京極サツキ
+  - 元宮チアキ
+- 学校・組織: Gehenna / ゲヘナ
+  資料: crossover/blue-archive/gehenna/problem-solver-68.yaml
+  掲載名・注記:
+  - 陸八魔アル
+  - 浅黄ムツキ
+  - 鬼方カヨコ
+  - 伊草ハルカ
+  人物名:
+  - 陸八魔アル
+  - 浅黄ムツキ
+  - 鬼方カヨコ
+  - 伊草ハルカ
+- 学校・組織: Gehenna / ゲヘナ
+  資料: crossover/blue-archive/gehenna/hot-spring-development.yaml
+  掲載名・注記:
+  - 鬼怒川カスミ
+  - 下倉メグ
+  人物名:
+  - 鬼怒川カスミ
+  - 下倉メグ
+- 学校・組織: Gehenna / ゲヘナ
+  資料: crossover/blue-archive/gehenna/emergency-medicine-club.yaml
+  掲載名・注記:
+  - 氷室セナ
+  人物名:
+  - 氷室セナ
+- 学校・組織: Gehenna / ゲヘナ
+  資料: crossover/blue-archive/gehenna/sparkle-club.yaml
+  掲載名・注記:
+  - 夜桜キララ
+  - 旗見エリカ
+  人物名:
+  - 夜桜キララ
+  - 旗見エリカ
+- 学校・組織: Gehenna / ゲヘナ
+  資料: crossover/blue-archive/gehenna/school-lunch-club.yaml
+  掲載名・注記:
+  - 愛清フウカ
+  - 牛牧ジュリ
+  人物名:
+  - 愛清フウカ
+  - 牛牧ジュリ
+- 学校・組織: Gehenna / ゲヘナ
+  資料: crossover/blue-archive/gehenna/gourmet-research-society.yaml
+  掲載名・注記:
+  - 黒舘ハルナ
+  - 赤司ジュンコ
+  - 鰐渕アカリ
+  - 獅子堂イズミ
+  人物名:
+  - 黒舘ハルナ
+  - 赤司ジュンコ
+  - 鰐渕アカリ
+  - 獅子堂イズミ
+- 学校・組織: Abydos / アビドス
+  資料: crossover/blue-archive/abydos/overview.yaml
+  掲載名・注記:
+  - アビドス全体の運用方針
+  人物名: []
+- 学校・組織: Abydos / アビドス
+  資料: crossover/blue-archive/abydos/foreclosure-task-force.yaml
+  掲載名・注記:
+  - 小鳥遊ホシノ
+  - 砂狼シロコ
+  - 十六夜ノノミ
+  - 黒見セリカ
+  - 奥空アヤネ
+  - 梔子ユメ（関連人物。個別運用対象ではなく背景注記）
+  人物名:
+  - 小鳥遊ホシノ
+  - 砂狼シロコ
+  - 十六夜ノノミ
+  - 黒見セリカ
+  - 奥空アヤネ
+  - 梔子ユメ
+由来:
+  旧ファイル: character-index.md
+  保存先: Git履歴

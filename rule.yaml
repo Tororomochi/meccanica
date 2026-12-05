@@ -177,15 +177,15 @@
   23:
     項目: 企業の商品リスト
     商品リスト:
-      - 公開資料: products/sangvis-food.md
+      - 公開資料: products/sangvis-food.yaml
         内容: 鉄血食品部門、il ponte del ricordo、鉄血チョコ、アイスの木、料亭デストロ亭ブランド食品
-      - 公開資料: products/la-camera-del-profumo.md
+      - 公開資料: products/la-camera-del-profumo.yaml
         内容: La camera del profumoの商品ラインナップ、吸入器、ベイプ、ネブライザー、ディフューザー
-      - 公開資料: products/vice-commander-menu.md
+      - 公開資料: products/vice-commander-menu.yaml
         内容: Vice Series / ミレニアム食堂追加メニュー詳細案。副司令補給思想に基づく食堂メニュー群、Vice Burrito、Vice Roll、Vice Pasta、Vice Arrabbiata、Yuzu
           Gentle Soup、Eimi Cold Soup、Alice Hero Wrap、Vice Bowl、アラビアータドッグ、セット案、食堂試験導入時の評価項目、公開用短文説明
     運用:
-      - 公開用の商品一覧は上のMarkdownを参照する。旧略称のtxt参照は使用しない。
+      - 公開用の商品一覧は上のYAMLを参照する。旧略称のtxt参照は使用しない。
       - 差異がある場合は公開側を優先し、必要に応じて内容を確認する。
   24:
     項目: MODYの設定の参照先

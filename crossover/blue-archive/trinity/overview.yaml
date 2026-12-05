@@ -1,7 +1,9 @@
 形式版: 1
 資料名: トリニティ総合学園：概要
 資料区分: 既存クロスオーバー設定の移行
-移行元: crossover/blue-archive/trinity/overview.md
+由来:
+  旧ファイル: crossover/blue-archive/trinity/overview.md
+  保存先: Git履歴
 注記: 旧資料には原作の要約・執筆上の解釈・本作独自設定が混在する。この移行では出典を再判定していない。
 前書き:
   本文: |-
@@ -219,12 +221,12 @@
       - シリアス時は、祈り、沈黙、非致傷制圧、政治的配慮、補習授業部の孤立で締める。
   - 見出し: 関連
     箇条書き:
-      - '`tea-party.md`'
-      - '`after-school-sweets-club.md`'
-      - '`make-up-work-club.md`'
-      - '`justice-task-force.md`'
-      - '`remedial-knights.md`'
-      - '`sisterhood.md`'
-      - '`../schale/sensei.md`'
-      - '`../schale/rin.md`'
-      - '`../millennium/seminar.md`'
+      - '`tea-party.yaml`'
+      - '`after-school-sweets-club.yaml`'
+      - '`make-up-work-club.yaml`'
+      - '`justice-task-force.yaml`'
+      - '`remedial-knights.yaml`'
+      - '`sisterhood.yaml`'
+      - '`../schale/sensei.yaml`'
+      - '`../schale/rin.yaml`'
+      - '`../millennium/seminar.yaml`'

@@ -1,7 +1,9 @@
 形式版: 1
 資料名: 七囚人：概要
 資料区分: 既存クロスオーバー設定の移行
-移行元: crossover/blue-archive/seven-prisoners/overview.md
+由来:
+  旧ファイル: crossover/blue-archive/seven-prisoners/overview.md
+  保存先: Git履歴
 注記: 旧資料には原作の要約・執筆上の解釈・本作独自設定が混在する。この移行では出典を再判定していない。
 原作再照合:
   確認日: '2026-12-05'
@@ -344,7 +346,7 @@
       - 事件後は、SCHALE・ヴァルキューレ・リン照会で処理する。
   - 見出し: 関連
     箇条書き:
-      - '`../schale/sensei.md`'
-      - '`../schale/rin.md`'
-      - '`../valkyrie/police-school.md`'
-      - '`../hyakkiyako/overview.md`'
+      - '`../schale/sensei.yaml`'
+      - '`../schale/rin.yaml`'
+      - '`../valkyrie/police-school.yaml`'
+      - '`../hyakkiyako/overview.yaml`'

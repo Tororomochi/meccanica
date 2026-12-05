@@ -1,7 +1,9 @@
 形式版: 1
 資料名: ヴァルキューレ警察学校：公安・生活安全
 資料区分: 既存クロスオーバー設定の移行
-移行元: crossover/blue-archive/valkyrie/police-school.md
+由来:
+  旧ファイル: crossover/blue-archive/valkyrie/police-school.md
+  保存先: Git履歴
 注記: 旧資料には原作の要約・執筆上の解釈・本作独自設定が混在する。この移行では出典を再判定していない。
 原作再照合:
   確認日: '2026-12-05'
@@ -276,7 +278,7 @@
       - アンナの秘密は暴かない。
   - 見出し: 関連
     箇条書き:
-      - '`../schale/sensei.md`'
-      - '`../schale/rin.md`'
-      - '`../srt/rabbit-squad.md`'
-      - '`../millennium/seminar.md`'
+      - '`../schale/sensei.yaml`'
+      - '`../schale/rin.yaml`'
+      - '`../srt/rabbit-squad.yaml`'
+      - '`../millennium/seminar.yaml`'

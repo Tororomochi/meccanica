@@ -1,7 +1,9 @@
 形式版: 1
 資料名: 百鬼夜行連合学院：忍術研究部
 資料区分: 既存クロスオーバー設定の移行
-移行元: crossover/blue-archive/hyakkiyako/ninjutsu-research-club.md
+由来:
+  旧ファイル: crossover/blue-archive/hyakkiyako/ninjutsu-research-club.md
+  保存先: Git履歴
 注記: 旧資料には原作の要約・執筆上の解釈・本作独自設定が混在する。この移行では出典を再判定していない。
 原作再照合:
   確認日: '2026-12-05'
@@ -336,9 +338,9 @@
       - アンナはツッコミながらも、最終的には少し面倒を見る。
   - 見出し: 関連
     箇条書き:
-      - '`overview.md`'
-      - '`yin-yang-club.md`'
-      - '`festival-operations-department.md`'
-      - '`training-club.md`'
-      - '`hyakkaryouran.md`'
-      - '`../schale/sensei.md`'
+      - '`overview.yaml`'
+      - '`yin-yang-club.yaml`'
+      - 'お祭り運営委員会（個別資料は未作成）'
+      - '`../millennium/training-club.yaml`'
+      - '`hyakkaryouran.yaml`'
+      - '`../schale/sensei.yaml`'

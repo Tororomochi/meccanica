@@ -1,0 +1,216 @@
+形式版: 1
+資料名: meccanica crossover docs
+資料区分: リポジトリ案内
+本文: |-
+  メカニカの外部作品クロスオーバー用設定資料リポジトリ。
+項目:
+  - 見出し: 同期スタート
+    本文: |-
+      「同期スタート」「あらすじアップ」「キャラ同期」では、最初に [START.yaml](START.yaml) を開く。そこから [RULES.yaml](RULES.yaml) と、必要に応じて [rule.yaml](rule.yaml) を読む。起動・運用ルールの正本は日本語YAML。
+
+      番号付きの章本文はMarkdown、章索引・時系列・同期地点・キャラクター索引・設定は日本語YAML。
+  - 見出し: 方針
+    箇条書き:
+      - メカニカはミレニアムの1年生ゲーム開発部の新人として扱う
+      - 本編データはここへ置かない。
+      - 人物・所属組織・関係性や構造化した索引は日本語YAML、あらすじ本文はMarkdownを使う。
+      - 公式設定は要約に留め、メカニカとの関係・クロスオーバー運用を中心に記録する。
+      - メカニカの原初情報、年齢、旧素性、帰還事故、2025年関連情報には触れない。
+      - アロナとプラナは、先生以外には基本的に認識できない。
+      - キヴォトスの学生は全員女子高校生として扱う。男子生徒は出さない。
+  - 見出し: Repository Root
+    本文: |-
+      ```text
+      .
+      ├── README.yaml
+      ├── START.yaml
+      ├── RULES.yaml
+      ├── rule.yaml
+      ├── character-index.yaml
+      ├── products/
+      ├── systems/
+      └── crossover/
+      ```
+  - 見出し: Systems
+    本文: |-
+      ```text
+      systems/
+      ├── README.yaml
+      ├── systems/medusa.yaml
+      └── systems/zener-protocol.yaml
+      ```
+  - 見出し: Products
+    本文: |-
+      ```text
+      products/
+      ├── products/la-camera-del-profumo.yaml
+      ├── products/sangvis-food.yaml
+      └── products/vice-commander-menu.yaml
+      ```
+  - 見出し: Speech Style
+    本文: |-
+      ```text
+      crossover/
+      └── speech-style/
+          ├── crossover/speech-style/griffin.yaml
+          ├── crossover/speech-style/paradeus.yaml
+          └── crossover/speech-style/sangvis-ferri.yaml
+      ```
+  - 見出し: Blue Archive / Core
+    本文: |-
+      人物設定は [キャラクター索引](character-index.yaml) から日本語YAMLを参照。設定更新はリンク先のYAMLのみで行う。
+
+      - [ワイルドハント芸術学院](crossover/blue-archive/wildhunt/overview.yaml)：オカルト研究会・特殊交易部・芸術評議会・寮監隊
+      - [オデュッセイア海洋高等学校](crossover/blue-archive/odyssey/overview.yaml)：ダイビング部・アイランド・トライデントほか
+
+      ```text
+      crossover/
+      └── blue-archive/
+          ├── crossover/blue-archive/schools.yaml
+          └── schale/
+              ├── arona-and-plana.yaml
+              ├── rin.yaml
+              └── sensei.yaml
+      ```
+  - 見出し: Blue Archive / Story
+    本文: |-
+      開始前に必ず `crossover/blue-archive/story/timestamp.yaml` を参照すること。
+      `timestamp.md` では数字が大きいほど新しいストーリーとして扱い、続きを書く場合や直近の流れを確認する場合は、最新番号のファイルと、その1つ前の番号のファイルを読むこと。
+
+      ```text
+      crossover/
+      └── blue-archive/
+          └── story/
+              ├── timeline.md
+              ├── timestamp.md
+              ├── crossover/blue-archive/story/01-millennium-d-sis-arc.md
+              ├── crossover/blue-archive/story/02-kaiser-illegal-liquor-investigation.md
+              ├── crossover/blue-archive/story/03-gohasute-independent-game-arc.md
+              ├── crossover/blue-archive/story/04-gohasute-mmo-launch-arc.md
+              ├── crossover/blue-archive/story/05-red-winter-dairy-and-himari-exoskeleton-arc.md
+              ├── crossover/blue-archive/story/06-shanhaijing-gohasute-update-arc.md
+              ├── crossover/blue-archive/story/07-shanhaijing-production-trinity-motion-capture-arc.md
+              ├── crossover/blue-archive/story/08-shanhaijing-dlc-release-and-pome-arc.md
+              ├── crossover/blue-archive/story/09-trinity-christmas-hot-wine-arc.md
+              ├── crossover/blue-archive/story/10-trinity-christmas-cross-school-arc.md
+              ├── crossover/blue-archive/story/11-trinity-christmas-snow-nog-arc.md
+              ├── crossover/blue-archive/story/12-trinity-christmas-finale-and-winter-break.md
+              ├── crossover/blue-archive/story/13-gohasute-transport-dlc-and-three-school-expansion-arc.md
+              ├── crossover/blue-archive/story/14-gohasute-drinnuy-infiltration-and-logistics-reconciliation-arc.md
+              ├── crossover/blue-archive/story/15-red-winter-fieldwork-and-227-hot-spring-arc.md
+              ├── crossover/blue-archive/story/16-gohasute-dlc3-production-teaser-and-completion-arc.md
+              ├── crossover/blue-archive/story/17-gohasute-dlc3-release-postgame-and-developer-aftermath-arc.md
+              ├── crossover/blue-archive/story/18-griffin-decoy-doctrine-and-sangvis-discrimination-incident.md
+              ├── crossover/blue-archive/story/19-juri-valentine-living-chocolate-incident.md
+              ├── 20-drum-crab-golden-worm-and-rejuvenation-ointment-arc.md
+              ├── crossover/blue-archive/story/21-harpyia-infiltration-kinsyun-research-and-yuna-arc.md
+              ├── crossover/blue-archive/story/22-trinity-dessert-404-family-and-zener-comedy-arc.md
+              ├── crossover/blue-archive/story/23-rc-aircraft-harpyia-ghost-and-gehenna-logistics-arc.md
+              ├── crossover/blue-archive/story/24-sensei-rescue-splatoon-and-thunder-emperor-aftermath-arc.md
+              ├── crossover/blue-archive/story/25-tu-berlin-sii-four-month-rewrite-and-schneider-sandwich-arc.md
+              ├── crossover/blue-archive/story/26-mdr-prank-scadente-muro-and-hyakkiyako-network-arc.md
+              ├── crossover/blue-archive/story/27-phaetusa-sweeper-urchin-pudding-and-oblaat-research-arc.md
+              ├── crossover/blue-archive/story/28-millennium-expo-code-box-and-helmet-gang-incident-arc.md
+              ├── crossover/blue-archive/story/29-millennium-expo-tank-arcade-and-seminar-reunion-arc.md
+              ├── crossover/blue-archive/story/30-millennium-expo-day-four-tank-simulator-and-arius-evening-arc.md
+              ├── crossover/blue-archive/story/31-millennium-expo-final-day-tank-medusa-and-veritas-arc.md
+              ├── crossover/blue-archive/story/32-millennium-arcade-redesign-and-griffin-close-combat-exam-arc.md
+              ├── crossover/blue-archive/story/33-millennium-arcade-ver2-red-winter-183-and-mass-production-arc.md
+              ├── crossover/blue-archive/story/34-purple-train-portal-guillotine-valkyrie-griffin-return-arc.md
+              ├── crossover/blue-archive/story/35-purple-train-abydos-recon-clean-one-medusa-cola-arc.md
+              ├── crossover/blue-archive/story/36-ceremonial-guard-rubber-duck-bear-and-purple-anomaly-review-arc.md
+              └── crossover/blue-archive/story/37-wildhunt-art-cargo-occult-404-and-portal-return-preparation-arc.md
+      ```
+  - 見出し: Azur Lane / Story
+    本文: |-
+      開始前に `crossover/azur-lane/story/timestamp.yaml` を参照する。
+      `timestamp.md` では数字が大きいほど新しいストーリーとして扱い、全体の物語順は `timeline.md` で管理する。
+
+      ```text
+      crossover/
+      └── azur-lane/
+          └── story/
+              ├── timeline.md
+              ├── timestamp.md
+              ├── crossover/azur-lane/story/01-akashi-return-port-politics-and-chocolate-arc.md
+              ├── crossover/azur-lane/story/02-iron-blood-dinergate-ginkgo-shogi-and-wycombe-abbey-arc.md
+              └── crossover/azur-lane/story/03-royal-meta-vice-commander-rescue-and-griffin-return-arc.md
+      ```
+  - 見出し: Blue Archive / Millennium
+    本文: |-
+      ```text
+      crossover/
+      └── blue-archive/
+          └── millennium/
+              ├── c-and-c.yaml
+              ├── engineering-department.yaml
+              ├── game-development-club.yaml
+              ├── seminar.yaml
+              ├── super-phenomenon-task-force.yaml
+              ├── training-club.yaml
+              └── veritas.yaml
+      ```
+  - 見出し: Blue Archive / Trinity
+    本文: |-
+      ```text
+      crossover/
+      └── blue-archive/
+          └── trinity/
+              ├── after-school-sweets-club.yaml
+              ├── arius.yaml
+              ├── justice-task-force.yaml
+              ├── make-up-work-club.yaml
+              ├── overview.yaml
+              ├── politics-and-factions.yaml
+              ├── remedial-knights.yaml
+              ├── sisterhood.yaml
+              └── tea-party.yaml
+      ```
+  - 見出し: Blue Archive / SRT
+    本文: |-
+      ```text
+      crossover/
+      └── blue-archive/
+          └── srt/
+              └── rabbit-squad.yaml
+      ```
+  - 見出し: Blue Archive / Highlander
+    本文: |-
+      ```text
+      crossover/
+      └── blue-archive/
+          └── highlander/
+              └── railroad-academy.yaml
+      ```
+  - 見出し: Blue Archive / Valkyrie
+    本文: |-
+      ```text
+      crossover/
+      └── blue-archive/
+          └── valkyrie/
+              └── police-school.yaml
+      ```
+  - 見出し: Blue Archive / Seven Prisoners
+    本文: |-
+      ```text
+      crossover/
+      └── blue-archive/
+          └── seven-prisoners/
+              └── overview.yaml
+      ```
+  - 見出し: Blue Archive / Shanhaijing
+    本文: |-
+      ```text
+      crossover/
+      └── blue-archive/
+          └── shanhaijing/
+              ├── alchemy-research-society.yaml
+              ├── genbu-trading-company.yaml
+              ├── genryumon.yaml
+              ├── overview.yaml
+              ├── peking-opera-club.yaml
+              └── plum-blossom-garden.yaml
+      ```
+由来:
+  旧ファイル: README.md
+  保存先: Git履歴

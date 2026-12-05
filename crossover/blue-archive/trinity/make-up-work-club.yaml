@@ -1,7 +1,9 @@
 形式版: 1
 資料名: トリニティ総合学園：補習授業部
 資料区分: 既存クロスオーバー設定の移行
-移行元: crossover/blue-archive/trinity/make-up-work-club.md
+由来:
+  旧ファイル: crossover/blue-archive/trinity/make-up-work-club.md
+  保存先: Git履歴
 注記: 旧資料には原作の要約・執筆上の解釈・本作独自設定が混在する。この移行では出典を再判定していない。
 原作再照合:
   確認日: '2026-12-05'
@@ -252,7 +254,7 @@
       - 下江コハル
       - 浦和ハナコ
 
-      > アズサはアリウスとの関係が強いため、`arius.md` にも接続する。現所属・日常運用は補習授業部側で扱う。
+      > アズサはアリウスとの関係が強いため、`arius.yaml` にも接続する。現所属・日常運用は補習授業部側で扱う。
   - 見出し: 補習授業部としてのアンナ接続
     下位項目:
       - 見出し: シリアス軸
@@ -271,10 +273,10 @@
           - ペロロ、補習プリント、紅茶会の作法、ミレニアム式の変な端末が騒動の種になる。
   - 見出し: 関連
     箇条書き:
-      - '`overview.md`'
-      - '`tea-party.md`'
-      - '`justice-task-force.md`'
-      - '`arius.md`'
-      - '`politics-and-factions.md`'
-      - '`../schale/sensei.md`'
-      - '`../millennium/game-development-club.md`'
+      - '`overview.yaml`'
+      - '`tea-party.yaml`'
+      - '`justice-task-force.yaml`'
+      - '`arius.yaml`'
+      - '`politics-and-factions.yaml`'
+      - '`../schale/sensei.yaml`'
+      - '`../millennium/game-development-club.yaml`'

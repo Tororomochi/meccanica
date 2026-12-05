@@ -1,7 +1,9 @@
 形式版: 1
 資料名: トリニティ総合学園：正義実現委員会
 資料区分: 既存クロスオーバー設定の移行
-移行元: crossover/blue-archive/trinity/justice-task-force.md
+由来:
+  旧ファイル: crossover/blue-archive/trinity/justice-task-force.md
+  保存先: Git履歴
 注記: 旧資料には原作の要約・執筆上の解釈・本作独自設定が混在する。この移行では出典を再判定していない。
 原作再照合:
   確認日: '2026-12-05'
@@ -238,6 +240,6 @@
           - 秩序と自由の衝突を軸にする。
   - 見出し: 関連
     箇条書き:
-      - '`tea-party.md`'
-      - '`after-school-sweets-club.md`'
-      - '`remedial-knights.md`'
+      - '`tea-party.yaml`'
+      - '`after-school-sweets-club.yaml`'
+      - '`remedial-knights.yaml`'

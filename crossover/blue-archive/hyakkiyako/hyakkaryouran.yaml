@@ -1,7 +1,9 @@
 形式版: 1
 資料名: 百鬼夜行連合学院：百花繚乱紛争調停委員会
 資料区分: 既存クロスオーバー設定の移行
-移行元: crossover/blue-archive/hyakkiyako/hyakkaryouran.md
+由来:
+  旧ファイル: crossover/blue-archive/hyakkiyako/hyakkaryouran.md
+  保存先: Git履歴
 注記: 旧資料には原作の要約・執筆上の解釈・本作独自設定が混在する。この移行では出典を再判定していない。
 原作再照合:
   確認日: '2026-12-05'
@@ -349,9 +351,9 @@
       - ナグサは覚悟、レンゲは勢い、キキョウは作戦参謀と悪ガキ監視、ユカリは箱入り娘と格式で役割分担する。
   - 見出し: 関連
     箇条書き:
-      - '`overview.md`'
-      - '`yin-yang-club.md`'
-      - '`festival-operations-department.md`'
-      - '`ninjutsu-research-club.md`'
-      - '`../schale/sensei.md`'
-      - '`../schale/rin.md`'
+      - '`overview.yaml`'
+      - '`yin-yang-club.yaml`'
+      - 'お祭り運営委員会（個別資料は未作成）'
+      - '`ninjutsu-research-club.yaml`'
+      - '`../schale/sensei.yaml`'
+      - '`../schale/rin.yaml`'

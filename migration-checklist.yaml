@@ -1,0 +1,252 @@
+形式版: 1
+資料名: 旧Markdown削除前チェックリスト
+状態: 削除は未実施。対象をユーザーが明示的に承認してから実行する。
+注意: 旧URLや過去のブックマークは、削除後にmainからは開けなくなる。過去コミットの履歴は残る。
+GitHub入口: README.md
+維持する本文:
+- crossover/azur-lane/story/01-akashi-return-port-politics-and-chocolate-arc.md
+- crossover/azur-lane/story/02-iron-blood-dinergate-ginkgo-shogi-and-wycombe-abbey-arc.md
+- crossover/azur-lane/story/03-royal-meta-vice-commander-rescue-and-griffin-return-arc.md
+- crossover/blue-archive/story/01-millennium-d-sis-arc.md
+- crossover/blue-archive/story/02-kaiser-illegal-liquor-investigation.md
+- crossover/blue-archive/story/03-gohasute-independent-game-arc.md
+- crossover/blue-archive/story/04-gohasute-mmo-launch-arc.md
+- crossover/blue-archive/story/05-red-winter-dairy-and-himari-exoskeleton-arc.md
+- crossover/blue-archive/story/06-shanhaijing-gohasute-update-arc.md
+- crossover/blue-archive/story/07-shanhaijing-production-trinity-motion-capture-arc.md
+- crossover/blue-archive/story/08-shanhaijing-dlc-release-and-pome-arc.md
+- crossover/blue-archive/story/09-trinity-christmas-hot-wine-arc.md
+- crossover/blue-archive/story/10-trinity-christmas-cross-school-arc.md
+- crossover/blue-archive/story/11-trinity-christmas-snow-nog-arc.md
+- crossover/blue-archive/story/12-trinity-christmas-finale-and-winter-break.md
+- crossover/blue-archive/story/13-gohasute-transport-dlc-and-three-school-expansion-arc.md
+- crossover/blue-archive/story/14-gohasute-drinnuy-infiltration-and-logistics-reconciliation-arc.md
+- crossover/blue-archive/story/15-red-winter-fieldwork-and-227-hot-spring-arc.md
+- crossover/blue-archive/story/16-gohasute-dlc3-production-teaser-and-completion-arc.md
+- crossover/blue-archive/story/17-gohasute-dlc3-release-postgame-and-developer-aftermath-arc.md
+- crossover/blue-archive/story/18-griffin-decoy-doctrine-and-sangvis-discrimination-incident.md
+- crossover/blue-archive/story/19-juri-valentine-living-chocolate-incident.md
+- crossover/blue-archive/story/20-drum-crab-golden-worm-and-rejuvenation-ointment-arc.md
+- crossover/blue-archive/story/21-harpyia-infiltration-kinsyun-research-and-yuna-arc.md
+- crossover/blue-archive/story/22-trinity-dessert-404-family-and-zener-comedy-arc.md
+- crossover/blue-archive/story/23-rc-aircraft-harpyia-ghost-and-gehenna-logistics-arc.md
+- crossover/blue-archive/story/24-sensei-rescue-splatoon-and-thunder-emperor-aftermath-arc.md
+- crossover/blue-archive/story/25-tu-berlin-sii-four-month-rewrite-and-schneider-sandwich-arc.md
+- crossover/blue-archive/story/26-mdr-prank-scadente-muro-and-hyakkiyako-network-arc.md
+- crossover/blue-archive/story/27-phaetusa-sweeper-urchin-pudding-and-oblaat-research-arc.md
+- crossover/blue-archive/story/28-millennium-expo-code-box-and-helmet-gang-incident-arc.md
+- crossover/blue-archive/story/29-millennium-expo-tank-arcade-and-seminar-reunion-arc.md
+- crossover/blue-archive/story/30-millennium-expo-day-four-tank-simulator-and-arius-evening-arc.md
+- crossover/blue-archive/story/31-millennium-expo-final-day-tank-medusa-and-veritas-arc.md
+- crossover/blue-archive/story/32-millennium-arcade-redesign-and-griffin-close-combat-exam-arc.md
+- crossover/blue-archive/story/33-millennium-arcade-ver2-red-winter-183-and-mass-production-arc.md
+- crossover/blue-archive/story/34-purple-train-portal-guillotine-valkyrie-griffin-return-arc.md
+- crossover/blue-archive/story/35-purple-train-abydos-recon-clean-one-medusa-cola-arc.md
+- crossover/blue-archive/story/36-ceremonial-guard-rubber-duck-bear-and-purple-anomaly-review-arc.md
+- crossover/blue-archive/story/37-wildhunt-art-cargo-occult-404-and-portal-return-preparation-arc.md
+件数内訳:
+  キャラ・学校索引: 2
+  章索引・時系列: 4
+  旧キャラ・組織設定: 51
+  話し方資料: 3
+  商品資料: 3
+  システム資料: 3
+候補一覧:
+- 削除候補: character-index.md
+  移行先: character-index.yaml
+  分類: キャラ・学校索引
+- 削除候補: crossover/azur-lane/story/timeline.md
+  移行先: crossover/azur-lane/story/timeline.yaml
+  分類: 章索引・時系列
+- 削除候補: crossover/azur-lane/story/timestamp.md
+  移行先: crossover/azur-lane/story/timestamp.yaml
+  分類: 章索引・時系列
+- 削除候補: crossover/blue-archive/abydos/foreclosure-task-force.md
+  移行先: crossover/blue-archive/abydos/foreclosure-task-force.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/abydos/overview.md
+  移行先: crossover/blue-archive/abydos/overview.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/gehenna/emergency-medicine-club.md
+  移行先: crossover/blue-archive/gehenna/emergency-medicine-club.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/gehenna/gourmet-research-society.md
+  移行先: crossover/blue-archive/gehenna/gourmet-research-society.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/gehenna/hot-spring-development.md
+  移行先: crossover/blue-archive/gehenna/hot-spring-development.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/gehenna/overview.md
+  移行先: crossover/blue-archive/gehenna/overview.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/gehenna/pandemonium-society.md
+  移行先: crossover/blue-archive/gehenna/pandemonium-society.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/gehenna/prefect-team.md
+  移行先: crossover/blue-archive/gehenna/prefect-team.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/gehenna/problem-solver-68.md
+  移行先: crossover/blue-archive/gehenna/problem-solver-68.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/gehenna/school-lunch-club.md
+  移行先: crossover/blue-archive/gehenna/school-lunch-club.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/gehenna/sparkle-club.md
+  移行先: crossover/blue-archive/gehenna/sparkle-club.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/highlander/railroad-academy.md
+  移行先: crossover/blue-archive/highlander/railroad-academy.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/hyakkiyako/hyakkaryouran.md
+  移行先: crossover/blue-archive/hyakkiyako/hyakkaryouran.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/hyakkiyako/nature-beauty.md
+  移行先: crossover/blue-archive/hyakkiyako/nature-beauty.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/hyakkiyako/ninjutsu-research-club.md
+  移行先: crossover/blue-archive/hyakkiyako/ninjutsu-research-club.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/hyakkiyako/overview.md
+  移行先: crossover/blue-archive/hyakkiyako/overview.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/hyakkiyako/yin-yang-club.md
+  移行先: crossover/blue-archive/hyakkiyako/yin-yang-club.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/millennium/c-and-c.md
+  移行先: crossover/blue-archive/millennium/c-and-c.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/millennium/engineering-department.md
+  移行先: crossover/blue-archive/millennium/engineering-department.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/millennium/game-development-club.md
+  移行先: crossover/blue-archive/millennium/game-development-club.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/millennium/seminar.md
+  移行先: crossover/blue-archive/millennium/seminar.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/millennium/super-phenomenon-task-force.md
+  移行先: crossover/blue-archive/millennium/super-phenomenon-task-force.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/millennium/training-club.md
+  移行先: crossover/blue-archive/millennium/training-club.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/millennium/veritas.md
+  移行先: crossover/blue-archive/millennium/veritas.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/red-winter/guard.md
+  移行先: crossover/blue-archive/red-winter/guard.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/red-winter/knowledge-liberation-front.md
+  移行先: crossover/blue-archive/red-winter/knowledge-liberation-front.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/red-winter/labor-party.md
+  移行先: crossover/blue-archive/red-winter/labor-party.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/red-winter/overview.md
+  移行先: crossover/blue-archive/red-winter/overview.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/red-winter/secretariat.md
+  移行先: crossover/blue-archive/red-winter/secretariat.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/red-winter/special-class.md
+  移行先: crossover/blue-archive/red-winter/special-class.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/schale/arona-and-plana.md
+  移行先: crossover/blue-archive/schale/arona-and-plana.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/schale/rin.md
+  移行先: crossover/blue-archive/schale/rin.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/schale/sensei.md
+  移行先: crossover/blue-archive/schale/sensei.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/schools.md
+  移行先: crossover/blue-archive/schools.yaml
+  分類: キャラ・学校索引
+- 削除候補: crossover/blue-archive/seven-prisoners/overview.md
+  移行先: crossover/blue-archive/seven-prisoners/overview.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/shanhaijing/alchemy-research-society.md
+  移行先: crossover/blue-archive/shanhaijing/alchemy-research-society.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/shanhaijing/genbu-trading-company.md
+  移行先: crossover/blue-archive/shanhaijing/genbu-trading-company.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/shanhaijing/genryumon.md
+  移行先: crossover/blue-archive/shanhaijing/genryumon.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/shanhaijing/overview.md
+  移行先: crossover/blue-archive/shanhaijing/overview.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/shanhaijing/peking-opera-club.md
+  移行先: crossover/blue-archive/shanhaijing/peking-opera-club.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/shanhaijing/plum-blossom-garden.md
+  移行先: crossover/blue-archive/shanhaijing/plum-blossom-garden.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/srt/rabbit-squad.md
+  移行先: crossover/blue-archive/srt/rabbit-squad.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/story/timeline.md
+  移行先: crossover/blue-archive/story/timeline.yaml
+  分類: 章索引・時系列
+- 削除候補: crossover/blue-archive/story/timestamp.md
+  移行先: crossover/blue-archive/story/timestamp.yaml
+  分類: 章索引・時系列
+- 削除候補: crossover/blue-archive/trinity/after-school-sweets-club.md
+  移行先: crossover/blue-archive/trinity/after-school-sweets-club.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/trinity/arius.md
+  移行先: crossover/blue-archive/trinity/arius.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/trinity/justice-task-force.md
+  移行先: crossover/blue-archive/trinity/justice-task-force.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/trinity/make-up-work-club.md
+  移行先: crossover/blue-archive/trinity/make-up-work-club.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/trinity/overview.md
+  移行先: crossover/blue-archive/trinity/overview.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/trinity/politics-and-factions.md
+  移行先: crossover/blue-archive/trinity/politics-and-factions.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/trinity/remedial-knights.md
+  移行先: crossover/blue-archive/trinity/remedial-knights.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/trinity/sisterhood.md
+  移行先: crossover/blue-archive/trinity/sisterhood.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/trinity/tea-party.md
+  移行先: crossover/blue-archive/trinity/tea-party.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/blue-archive/valkyrie/police-school.md
+  移行先: crossover/blue-archive/valkyrie/police-school.yaml
+  分類: 旧キャラ・組織設定
+- 削除候補: crossover/speech-style/griffin.md
+  移行先: crossover/speech-style/griffin.yaml
+  分類: 話し方資料
+- 削除候補: crossover/speech-style/paradeus.md
+  移行先: crossover/speech-style/paradeus.yaml
+  分類: 話し方資料
+- 削除候補: crossover/speech-style/sangvis-ferri.md
+  移行先: crossover/speech-style/sangvis-ferri.yaml
+  分類: 話し方資料
+- 削除候補: products/la-camera-del-profumo.md
+  移行先: products/la-camera-del-profumo.yaml
+  分類: 商品資料
+- 削除候補: products/sangvis-food.md
+  移行先: products/sangvis-food.yaml
+  分類: 商品資料
+- 削除候補: products/vice-commander-menu.md
+  移行先: products/vice-commander-menu.yaml
+  分類: 商品資料
+- 削除候補: systems/README.md
+  移行先: systems/README.yaml
+  分類: システム資料
+- 削除候補: systems/medusa.md
+  移行先: systems/medusa.yaml
+  分類: システム資料
+- 削除候補: systems/zener-protocol.md
+  移行先: systems/zener-protocol.yaml
+  分類: システム資料

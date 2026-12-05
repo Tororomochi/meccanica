@@ -1,7 +1,9 @@
 形式版: 1
 資料名: 山海経高級中学校：概要
 資料区分: 既存クロスオーバー設定の移行
-移行元: crossover/blue-archive/shanhaijing/overview.md
+由来:
+  旧ファイル: crossover/blue-archive/shanhaijing/overview.md
+  保存先: Git履歴
 注記: 旧資料には原作の要約・執筆上の解釈・本作独自設定が混在する。この移行では出典を再判定していない。
 前書き:
   本文: |-
@@ -64,12 +66,12 @@
       - 人間相手はノーキル。子ども相手には特に柔らかく対応する。
   - 見出し: 関連
     箇条書き:
-      - '`genryumon.md`'
-      - '`alchemy-research-society.md`'
-      - '`plum-blossom-garden.md`'
-      - '`genbu-trading-company.md`'
-      - '`peking-opera-club.md`'
-      - '`../schale/sensei.md`'
-      - '`../schale/rin.md`'
-      - '`../millennium/seminar.md`'
-      - '`../valkyrie/police-school.md`'
+      - '`genryumon.yaml`'
+      - '`alchemy-research-society.yaml`'
+      - '`plum-blossom-garden.yaml`'
+      - '`genbu-trading-company.yaml`'
+      - '`peking-opera-club.yaml`'
+      - '`../schale/sensei.yaml`'
+      - '`../schale/rin.yaml`'
+      - '`../millennium/seminar.yaml`'
+      - '`../valkyrie/police-school.yaml`'

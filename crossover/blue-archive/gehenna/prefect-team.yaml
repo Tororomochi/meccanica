@@ -1,7 +1,9 @@
 形式版: 1
 資料名: ゲヘナ学園：風紀委員会
 資料区分: 既存クロスオーバー設定の移行
-移行元: crossover/blue-archive/gehenna/prefect-team.md
+由来:
+  旧ファイル: crossover/blue-archive/gehenna/prefect-team.md
+  保存先: Git履歴
 注記: 旧資料には原作の要約・執筆上の解釈・本作独自設定が混在する。この移行では出典を再判定していない。
 原作再照合:
   確認日: '2026-12-05'
@@ -517,7 +519,7 @@
       - 戦闘描写は非致傷・制圧・安全確認中心にする。
   - 見出し: 関連
     箇条書き:
-      - '`overview.md`'
-      - '`hot-spring-development.md`'
-      - '`problem-solver-68.md`'
-      - '`pandemonium-society.md`'
+      - '`overview.yaml`'
+      - '`hot-spring-development.yaml`'
+      - '`problem-solver-68.yaml`'
+      - '`pandemonium-society.yaml`'

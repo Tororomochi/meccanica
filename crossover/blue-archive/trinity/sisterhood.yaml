@@ -1,7 +1,9 @@
 形式版: 1
 資料名: トリニティ総合学園：シスターフッド
 資料区分: 既存クロスオーバー設定の移行
-移行元: crossover/blue-archive/trinity/sisterhood.md
+由来:
+  旧ファイル: crossover/blue-archive/trinity/sisterhood.md
+  保存先: Git履歴
 注記: 旧資料には原作の要約・執筆上の解釈・本作独自設定が混在する。この移行では出典を再判定していない。
 原作再照合:
   確認日: '2026-12-05'
@@ -201,5 +203,5 @@
       - 軍機領域には入らない。
   - 見出し: 関連
     箇条書き:
-      - '`remedial-knights.md`'
-      - '`tea-party.md`'
+      - '`remedial-knights.yaml`'
+      - '`tea-party.yaml`'

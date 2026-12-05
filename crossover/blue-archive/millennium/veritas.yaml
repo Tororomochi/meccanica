@@ -1,7 +1,9 @@
 形式版: 1
 資料名: ミレニアム：ヴェリタス
 資料区分: 既存クロスオーバー設定の移行
-移行元: crossover/blue-archive/millennium/veritas.md
+由来:
+  旧ファイル: crossover/blue-archive/millennium/veritas.md
+  保存先: Git履歴
 注記: 旧資料には原作の要約・執筆上の解釈・本作独自設定が混在する。この移行では出典を再判定していない。
 原作再照合:
   確認日: '2026-12-05'
@@ -306,7 +308,7 @@
           - 技術的には鋭く、SII、CDS、Scadente Muro、MODY、認識阻害、冗長化思想に強い興味を持つ。
           - ただしアンナの軍機領域には到達できない。
           - 技術会話では互いに煽り合うが、核心には踏み込まない。
-          - 詳細な運用は `super-phenomenon-task-force.md` 側で扱う。
+          - 詳細な運用は `super-phenomenon-task-force.yaml` 側で扱う。
       - 見出し: 例文
         例文・記録: |-
           「ふふん。実に興味深いですね。」
@@ -354,6 +356,6 @@
           電子戦・侵入・妨害・傍受の具体手順は書かない。クロスオーバー運用では「ログ」「負荷」「解析」「通信傾向」「対抗措置」程度の表現に留める。
   - 見出し: 関連
     箇条書き:
-      - '`seminar.md`'
-      - '`super-phenomenon-task-force.md`'
-      - '`kei.md`'
+      - '`seminar.yaml`'
+      - '`super-phenomenon-task-force.yaml`'
+      - '`super-phenomenon-task-force.yaml`（ケイ）'

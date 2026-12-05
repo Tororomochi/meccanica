@@ -8,11 +8,12 @@
   作業入口: START.yaml
   運用ルール: RULES.yaml
   原本案内・描写ルールの補足: rule.yaml
-  キャラクター索引: character-index.md
+  キャラクター索引: character-index.yaml
   キャラクター設定: 索引からリンクされた日本語YAML。
-  ストーリー資料: 作品別の章索引・時系列・番号付き章ファイルはMarkdownのまま維持する。
-  公開用資料: 商品、システム、全校案内など、別途移行していない公開用Markdownは引き続き参照する。
-  移行済みMarkdown: 旧リンク・差分確認のため保管。作業で読むルールの正本にはしない。
+  ストーリー本文: 作品別の番号付き章ファイルはMarkdownとして維持する。
+  ストーリーの章索引・時系列・同期地点: 作品別のYAMLを正本とする。
+  公開用資料: 商品、システム、話し方、全校案内の正本は日本語YAML。README.mdはGitHubの入口として残す。
+  移行済みMarkdown: 旧リンク・差分確認のため保管。移行済みの設定資料・索引の旧MDは正本として参照しない。
 基本運用:
   - このリポジトリはメカニカの外部作品クロスオーバー設定資料に限り、本編データを置かない。
   - ブルアカ関連の学校、組織、キャラクター、メカニカとの関係・運用・認知範囲を整理する。
@@ -46,8 +47,8 @@
   アズールレーン:
     - 続きや直近状況を確認する場合は最新章を読み、二章以上あれば一つ前も読む。必要に応じて時系列を照合する。
 主な参照先:
-  - character-index.md
-  - crossover/blue-archive/schools.md
+  - character-index.yaml
+  - crossover/blue-archive/schools.yaml
   - crossover/blue-archive/schale/
   - crossover/blue-archive/millennium/
   - crossover/blue-archive/trinity/
@@ -55,10 +56,10 @@
   - crossover/blue-archive/abydos/
   - crossover/blue-archive/wildhunt/overview.yaml
   - crossover/blue-archive/odyssey/overview.yaml
-  - crossover/blue-archive/story/timestamp.md
-  - crossover/blue-archive/story/timeline.md
-  - crossover/azur-lane/story/timestamp.md
-  - crossover/azur-lane/story/timeline.md
-  - systems/README.md
+  - crossover/blue-archive/story/timestamp.yaml
+  - crossover/blue-archive/story/timeline.yaml
+  - crossover/azur-lane/story/timestamp.yaml
+  - crossover/azur-lane/story/timeline.yaml
+  - systems/README.yaml
 移行時の参照整理:
   連邦生徒会: 未作成の専用ディレクトリに依存せず、キャラクター索引からシャーレ側資料を参照する。

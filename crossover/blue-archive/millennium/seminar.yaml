@@ -1,7 +1,9 @@
 形式版: 1
 資料名: ミレニアム：セミナー
 資料区分: 既存クロスオーバー設定の移行
-移行元: crossover/blue-archive/millennium/seminar.md
+由来:
+  旧ファイル: crossover/blue-archive/millennium/seminar.md
+  保存先: Git履歴
 注記: 旧資料には原作の要約・執筆上の解釈・本作独自設定が混在する。この移行では出典を再判定していない。
 原作再照合:
   確認日: '2026-12-05'
@@ -356,7 +358,7 @@
           - ノアはHSAM相当の記憶力を安定して使いこなす。穏やかな微笑みと記録で追い詰める
   - 見出し: 関連予定
     箇条書き:
-      - '`game-development-club.md`'
-      - '`veritas.md`'
-      - '`c-and-c.md`'
-      - '`kei.md`'
+      - '`game-development-club.yaml`'
+      - '`veritas.yaml`'
+      - '`c-and-c.yaml`'
+      - '`super-phenomenon-task-force.yaml`（ケイ）'

@@ -1,7 +1,9 @@
 形式版: 1
 資料名: SCHALE：七神リン
 資料区分: 既存クロスオーバー設定の移行
-移行元: crossover/blue-archive/schale/rin.md
+由来:
+  旧ファイル: crossover/blue-archive/schale/rin.md
+  保存先: Git履歴
 注記: 旧資料には原作の要約・執筆上の解釈・本作独自設定が混在する。この移行では出典を再判定していない。
 原作再照合:
   確認日: '2026-12-05'
@@ -135,7 +137,7 @@
 共通・補足:
   - 見出し: 関連
     箇条書き:
-      - '`sensei.md`'
-      - '`arona-and-plana.md`'
-      - '`../millennium/seminar.md`'
-      - '`../trinity/tea-party.md`'
+      - '`sensei.yaml`'
+      - '`arona-and-plana.yaml`'
+      - '`../millennium/seminar.yaml`'
+      - '`../trinity/tea-party.yaml`'

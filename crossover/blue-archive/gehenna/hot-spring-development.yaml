@@ -1,7 +1,9 @@
 形式版: 1
 資料名: ゲヘナ学園：温泉開発部
 資料区分: 既存クロスオーバー設定の移行
-移行元: crossover/blue-archive/gehenna/hot-spring-development.md
+由来:
+  旧ファイル: crossover/blue-archive/gehenna/hot-spring-development.md
+  保存先: Git履歴
 注記: 旧資料には原作の要約・執筆上の解釈・本作独自設定が混在する。この移行では出典を再判定していない。
 原作再照合:
   確認日: '2026-12-05'
@@ -346,6 +348,6 @@
       - アンナの原初情報、旧素性、年齢、帰還事故、2025年関連情報には触れない。
   - 見出し: 関連
     箇条書き:
-      - '`overview.md`'
-      - '`prefect-team.md`'
-      - '`problem-solver-68.md`'
+      - '`overview.yaml`'
+      - '`prefect-team.yaml`'
+      - '`problem-solver-68.yaml`'

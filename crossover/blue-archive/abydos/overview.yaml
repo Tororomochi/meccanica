@@ -1,7 +1,9 @@
 形式版: 1
 資料名: アビドス高等学校：概要
 資料区分: 既存クロスオーバー設定の移行
-移行元: crossover/blue-archive/abydos/overview.md
+由来:
+  旧ファイル: crossover/blue-archive/abydos/overview.md
+  保存先: Git履歴
 注記: 旧資料には原作の要約・執筆上の解釈・本作独自設定が混在する。この移行では出典を再判定していない。
 前書き:
   本文: |-
@@ -73,6 +75,6 @@
       | アヤネ | 高 | 説教担当。被害報告を管理する。 |
   - 見出し: 関連
     箇条書き:
-      - '`foreclosure-task-force.md`'
-      - '`../schale/sensei.md`'
-      - '`../gehenna/problem-solver-68.md`'
+      - '`foreclosure-task-force.yaml`'
+      - '`../schale/sensei.yaml`'
+      - '`../gehenna/problem-solver-68.yaml`'
