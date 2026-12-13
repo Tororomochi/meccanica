@@ -35,7 +35,8 @@
       - レッドウィンター事務局
       - レッドウィンター親衛隊
       - 工務部 / 労働者系
-      - 特別クラス
+      - 227号特別クラス（天見ノドカ・間宵シグレ）
+      - 183号特別クラス（仁木アンナ・二木エリナ・古畑ラナ）。メカニカとの面識は第33章のミレニアム訪問で成立。
       - 知識解放戦線
   - 見出し: レッドウィンター側が知っていること
     下位項目:
@@ -70,7 +71,8 @@
       - '`secretariat.yaml`'
       - '`guard.yaml`'
       - '`labor-party.yaml`'
-      - '`special-class.yaml`'
+      - '[227号特別クラス](special-class.yaml)'
+      - '[183号特別クラス](special-class-183.yaml)'
       - '`knowledge-liberation-front.yaml`'
       - '`../schale/sensei.yaml`'
       - '`../schale/rin.yaml`'

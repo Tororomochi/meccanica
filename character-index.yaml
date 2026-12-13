@@ -218,6 +218,11 @@
         箇条書き:
           - 天見ノドカ
           - 間宵シグレ
+      - 見出し: '[183号特別クラス](crossover/blue-archive/red-winter/special-class-183.yaml)'
+        箇条書き:
+          - 仁木アンナ
+          - 二木エリナ
+          - 古畑ラナ
       - 見出し: '[crossover/blue-archive/red-winter/knowledge-liberation-front.yaml](crossover/blue-archive/red-winter/knowledge-liberation-front.yaml)'
         本文: |-
           - 姫木メル
@@ -676,6 +681,17 @@
   人物名:
   - 天見ノドカ
   - 間宵シグレ
+- 学校・組織: Red Winter / レッドウィンター
+  資料: crossover/blue-archive/red-winter/special-class-183.yaml
+  掲載名・注記:
+  - 183号特別クラス
+  - 仁木アンナ
+  - 二木エリナ
+  - 古畑ラナ
+  人物名:
+  - 仁木アンナ
+  - 二木エリナ
+  - 古畑ラナ
 - 学校・組織: Red Winter / レッドウィンター
   資料: crossover/blue-archive/red-winter/knowledge-liberation-front.yaml
   掲載名・注記:
