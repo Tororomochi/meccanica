@@ -76,14 +76,14 @@
   - 見出し: Blue Archive / Story
     本文: |-
       開始前に必ず `crossover/blue-archive/story/timestamp.yaml` を参照すること。
-      `timestamp.md` では数字が大きいほど新しいストーリーとして扱い、続きを書く場合や直近の流れを確認する場合は、最新番号のファイルと、その1つ前の番号のファイルを読むこと。
+      `timestamp.yaml` では数字が大きいほど新しいストーリーとして扱い、続きを書く場合や直近の流れを確認する場合は、最新番号のファイルと、その1つ前の番号のファイルを読むこと。
 
       ```text
       crossover/
       └── blue-archive/
           └── story/
-              ├── timeline.md
-              ├── timestamp.md
+              ├── timeline.yaml
+              ├── timestamp.yaml
               ├── crossover/blue-archive/story/01-millennium-d-sis-arc.md
               ├── crossover/blue-archive/story/02-kaiser-illegal-liquor-investigation.md
               ├── crossover/blue-archive/story/03-gohasute-independent-game-arc.md
@@ -121,7 +121,8 @@
               ├── crossover/blue-archive/story/35-purple-train-abydos-recon-clean-one-medusa-cola-arc.md
               ├── crossover/blue-archive/story/36-ceremonial-guard-rubber-duck-bear-and-purple-anomaly-review-arc.md
               ├── crossover/blue-archive/story/37-wildhunt-art-cargo-occult-404-and-portal-return-preparation-arc.md
-              └── crossover/blue-archive/story/38-gehenna-return-sensei-rejuvenation-guardian-meeting-and-rabbit-office-arc.md
+              ├── crossover/blue-archive/story/38-gehenna-return-sensei-rejuvenation-guardian-meeting-and-rabbit-office-arc.md
+              └── crossover/blue-archive/story/39-gehenna-cup-poker-and-himari-ogas-zener-arc.md
       ```
   - 見出し: Azur Lane / Story
     本文: |-

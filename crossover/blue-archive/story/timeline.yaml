@@ -278,6 +278,29 @@
           - `../millennium/game-development-club.yaml`
           - `../srt/rabbit-squad.yaml`
           - `../schale/sensei.yaml`
+      - 見出し: 'T49: ゲヘナカップ前哨戦・POKER小隊・ヒマリのOGAS／ツェナー解析と監査騒動編'
+        本文: |-
+          - 第4日、シャーレの事務支援を終え、昼の寿司で先生の味覚の変化を記録してサヤに送る。窓外の車列からゲヘナカップを知る。
+          - マコトの依頼でトリニティとレッドウィンターに単独潜入。補習授業部、183号、チェリノの車両関係資料を集め、230万円の入金後に納品。
+          - 今度はミレニアム側でC&Cと六人の臨時小隊POKERを結成。チャコールが万魔殿から指揮し、ハートが車庫を発見。ティーガーIの映像を送信し、領収書も別途確保する。120万円を六等分。三日後、ケイが解散命令を伝え、インカムを回収。
+          - ヒマリが貸与品を解析し、脳波カチューシャと車椅子でツェナーとOGASを独自実装。ケイ、エージェントに接続し、ドリーマーと再会。OGASの通信権限だけを得る。
+          - 美容談義をからかわれ、ヒマリがグリフィン内部網にツェナーで無断接続。AK-12とMDRが対応し軍機へのアクセスは確認されず。アンナは隔離環境を用意し、審査省略をヘリアンに叱られ経緯説明書を提出。ヒマリは操作と発話を分け、ケイとのマイク通話試験を終える。
+          - **直近同期地点：グリフィンの404小隊の部屋。** メカニカとG11がうつぼーんを分け合い姉争い。416がApfelbrotを一枚ずつ渡し、UMP45が双子みたいだと笑う。大会は開幕前。
+
+          関連資料:
+          - `39-gehenna-cup-poker-and-himari-ogas-zener-arc.md`
+          - `38-gehenna-return-sensei-rejuvenation-guardian-meeting-and-rabbit-office-arc.md`
+          - `../millennium/c-and-c.yaml`
+          - `../millennium/game-development-club.yaml`
+          - `../millennium/super-phenomenon-task-force.yaml`
+          - `../millennium/engineering-department.yaml`
+          - `../millennium/seminar.yaml`
+          - `../gehenna/pandemonium-society.yaml`
+          - `../gehenna/prefect-team.yaml`
+          - `../trinity/tea-party.yaml`
+          - `../trinity/make-up-work-club.yaml`
+          - `../red-winter/special-class-183.yaml`
+          - `../../../systems/zener-protocol.yaml`
 作品: ブルアカ
 時系列:
   - 時系列番号: 32
@@ -451,6 +474,22 @@
       - ../millennium/game-development-club.yaml
       - ../srt/rabbit-squad.yaml
       - ../schale/sensei.yaml
+  - 時系列番号: 49
+    題名: ゲヘナカップ前哨戦・POKER小隊・ヒマリのOGAS／ツェナー解析と監査騒動編
+    関連資料一覧:
+      - 39-gehenna-cup-poker-and-himari-ogas-zener-arc.md
+      - 38-gehenna-return-sensei-rejuvenation-guardian-meeting-and-rabbit-office-arc.md
+      - ../millennium/c-and-c.yaml
+      - ../millennium/game-development-club.yaml
+      - ../millennium/super-phenomenon-task-force.yaml
+      - ../millennium/engineering-department.yaml
+      - ../millennium/seminar.yaml
+      - ../gehenna/pandemonium-society.yaml
+      - ../gehenna/prefect-team.yaml
+      - ../trinity/tea-party.yaml
+      - ../trinity/make-up-work-club.yaml
+      - ../red-winter/special-class-183.yaml
+      - ../../../systems/zener-protocol.yaml
 由来:
   旧ファイル: crossover/blue-archive/story/timeline.md
   保存先: Git履歴
